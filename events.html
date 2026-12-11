@@ -1,10 +1,10 @@
 <!doctype html><html lang="en"><head><script>document.documentElement.classList.add("js")</script><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Events — 20eightClub</title>
-<meta name="description" content="Next 20eightClub meet: December 13, 9 AM, Weston Town Center. South Florida's best supercars, one lot, one morning.">
+<meta name="description" content="Next 20eightClub meet: December 13, 11 AM – 1 PM, Weston Town Center. South Florida's best supercars, one lot, one morning.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="20eightClub">
 <meta property="og:title" content="Events — 20eightClub">
-<meta property="og:description" content="Next 20eightClub meet: December 13, 9 AM, Weston Town Center. South Florida's best supercars, one lot, one morning.">
+<meta property="og:description" content="Next 20eightClub meet: December 13, 11 AM – 1 PM, Weston Town Center. South Florida's best supercars, one lot, one morning.">
 <meta property="og:url" content="https://the20eightclub.com/events">
 <meta property="og:image" content="https://the20eightclub.com/og-image.jpg">
 <meta property="og:image:width" content="1200">
@@ -12,7 +12,7 @@
 <meta property="og:image:alt" content="20eightClub logo over a club meet at Weston Town Center">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Events — 20eightClub">
-<meta name="twitter:description" content="Next 20eightClub meet: December 13, 9 AM, Weston Town Center. South Florida's best supercars, one lot, one morning.">
+<meta name="twitter:description" content="Next 20eightClub meet: December 13, 11 AM – 1 PM, Weston Town Center. South Florida's best supercars, one lot, one morning.">
 <meta name="twitter:image" content="https://the20eightclub.com/og-image.jpg">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Permanent+Marker&display=swap" rel="stylesheet">
 <style>
@@ -236,7 +236,7 @@ transform:translateX(-200%) skewX(-12deg);animation:sweep 1.4s cubic-bezier(.45,
 <header class="hero ehero" id="top">
 <p class="tagline">Next meet</p>
 <h1>December 13. <span class="m">Weston Town Center.</span></h1>
-<p class="lead">9 AM. South Florida's best supercars, one lot, one morning.</p>
+<p class="lead">11 AM – 1 PM. South Florida's best supercars, one lot, one morning.</p>
 <div class="countdown" id="countdown" hidden><b id="cd-num"></b><span id="cd-label">days to go</span></div>
 <div class="btns"><a class="btn" href="/home#join">Get the Invite</a><a class="btn ghost" href="https://www.google.com/maps/search/?api=1&amp;query=Weston+Town+Center+Weston+FL" target="_blank" rel="noopener">Get Directions</a></div>
 <div class="roadline" aria-hidden="true" style="margin-top:28px"></div>
@@ -288,11 +288,11 @@ els.forEach(function(e){io.observe(e)});})();
 </script>
 <script>
 (function(){var el=document.getElementById('countdown');if(!el)return;
-var start=Date.parse('2026-12-13T09:00:00-05:00');
+var start=Date.parse('2026-12-13T11:00:00-05:00');
 function ymd(t){return new Intl.DateTimeFormat('en-CA',{timeZone:'America/New_York',year:'numeric',month:'2-digit',day:'2-digit'}).format(t)}
 function tick(){var now=Date.now(),today=ymd(now),ev='2026-12-13';
 if(today>ev){el.hidden=true;return}
-if(today===ev){document.getElementById('cd-num').textContent='Today';document.getElementById('cd-label').textContent='9 AM · Weston Town Center';el.hidden=false;return}
+if(today===ev){document.getElementById('cd-num').textContent='Today';document.getElementById('cd-label').textContent='11 AM – 1 PM · Weston Town Center';el.hidden=false;return}
 var a=Date.parse(today+'T12:00:00Z'),b=Date.parse(ev+'T12:00:00Z'),n=Math.round((b-a)/864e5);
 document.getElementById('cd-num').textContent=n;document.getElementById('cd-label').textContent=(n===1?'day':'days')+' to go';el.hidden=false}
 tick();setInterval(tick,60000)})();
